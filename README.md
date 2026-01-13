@@ -1,0 +1,1 @@
+It is called "naive" because it assumes that the presence of a particular feature in a class is completely unrelated to the presence of any other feature. Even if features depend on each other, the algorithm treats them as independent contributors to the probability.
